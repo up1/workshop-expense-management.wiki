@@ -8,6 +8,7 @@ $npm create vite@latest
 ## Install dependencies
 ```
 $npm install vue-router pinia axios
+$npm install -D tailwindcss @tailwindcss/vite
 ```
 
 ## Start dev server

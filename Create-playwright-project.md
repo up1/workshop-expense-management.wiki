@@ -14,3 +14,17 @@ project structure
 │   └── example.spec.ts
 └── playwright.config.ts
 ```
+
+## Config file `playwright.config.ts`
+```
+fullyParallel: false,
+
+reporter: [['html', { open: 'never' }]],
+
+projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
+],
+```

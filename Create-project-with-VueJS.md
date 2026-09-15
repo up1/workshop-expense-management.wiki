@@ -5,6 +5,11 @@
 $npm create vite@latest
 ```
 
+## Install dependencies
+```
+$npm install vue-router pinia axios
+```
+
 ## Start dev server
 ```
 $npm run dev

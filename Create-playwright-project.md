@@ -28,3 +28,12 @@ projects: [
     },
 ],
 ```
+
+## Run test
+```
+$npx playwright test
+
+$npx playwright test --headed
+
+$npx playwright test --ui
+```
